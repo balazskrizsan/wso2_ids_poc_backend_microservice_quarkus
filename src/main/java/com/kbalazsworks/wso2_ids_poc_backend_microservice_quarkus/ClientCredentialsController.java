@@ -1,4 +1,4 @@
-package com.kbalazsworks;
+package com.kbalazsworks.wso2_ids_poc_backend_microservice_quarkus;
 
 import io.quarkus.security.identity.SecurityIdentity;
 import jakarta.annotation.security.RolesAllowed;
